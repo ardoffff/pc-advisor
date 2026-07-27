@@ -1,0 +1,8 @@
+{
+  "name": "PC Advisor AI",
+  "description": "An intelligent web application that helps users choose the perfect computer and diagnose hardware or software issues through AI-driven recommendations and step-by-step troubleshooting.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
